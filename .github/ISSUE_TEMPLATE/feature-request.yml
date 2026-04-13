@@ -1,0 +1,31 @@
+name: Feature request
+description: Create a brief feature issue
+title: "[Feature] "
+projects: ["Cortex-Kernel/1"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be added?
+      placeholder: Add support for...
+    validations:
+      required: true
+
+  - type: textarea
+    id: value
+    attributes:
+      label: Value
+      description: Why does this matter?
+      placeholder: This helps users...
+    validations:
+      required: true
+
+  - type: textarea
+    id: done_when
+    attributes:
+      label: Done when
+      description: What makes this complete?
+      placeholder: Users can complete the task end-to-end
+    validations:
+      required: true
